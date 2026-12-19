@@ -1,0 +1,37 @@
+{
+  "manifest_version": "1.0",
+  "products": [
+    {
+      "id": "sales_sample_csv",
+      "name": "Q1 2026 Regional Sales Sample",
+      "description": "Sample regional hardware and software order dataset wrapped with SHA-256 source provenance.",
+      "source_type": "csv",
+      "location": "sales_sample.csv",
+      "owner": "analytics-team",
+      "license": "CC-BY-4.0",
+      "tags": ["sales", "sample", "csv"],
+      "schema_fields": [
+        "order_id",
+        "date",
+        "region",
+        "product",
+        "category",
+        "units",
+        "unit_price",
+        "total_usd"
+      ],
+      "expected_sha256": "396e88c222c50dde55ad9ca2946983c26f269bd10a0e052e00c271d779e086b0"
+    },
+    {
+      "id": "public_github_zen_api",
+      "name": "GitHub Public API Posts Snapshot",
+      "description": "Public JSON API snapshot template demonstrating HTTP provenance hashing and citation URI tagging.",
+      "source_type": "api",
+      "location": "https://jsonplaceholder.typicode.com/posts?_limit=5",
+      "owner": "open-data",
+      "license": "MIT",
+      "tags": ["api", "public", "snapshot"],
+      "schema_fields": ["userId", "id", "title", "body"]
+    }
+  ]
+}

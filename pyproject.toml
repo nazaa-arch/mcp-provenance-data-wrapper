@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-provenance-data-wrapper"
+version = "0.1.0"
+description = "MCP server and data wrapper that turns CSV, JSON, SQLite, and public API snapshots into provenance-tagged reusable data products."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Muhammad Naza Firmansyah" },
+]
+keywords = ["mcp", "provenance", "data-product", "sqlite", "csv", "json-rpc"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.scripts]
+provenance-mcp = "provenance_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["provenance_mcp*"]
