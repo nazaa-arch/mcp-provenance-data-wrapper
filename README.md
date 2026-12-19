@@ -1,5 +1,7 @@
 # MCP Provenance-Tagged Data Product Wrapper
 
+[![CI](https://github.com/nazaa-arch/mcp-provenance-data-wrapper/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/mcp-provenance-data-wrapper/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A lightweight, zero-dependency Python MCP server (plus a TypeScript `@modelcontextprotocol/sdk` template) that wraps **CSV**, **JSON/JSONL**, **read-only SQLite**, and **public HTTP API snapshots** into **provenance-tagged, verifiable data products**.
 
 Every query response carries cryptographic lineage metadata (`sha256`, `citation_uri`, `source_uri`, `extracted_at`, `row_count`, and query parameters) so AI assistants and downstream pipelines can cite, audit, and verify exactly where data came from.
