@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcp-provenance-data-wrapper"
-version = "0.1.0"
+version = "1.0.0"
 description = "MCP server and data wrapper that turns CSV, JSON, SQLite, and public API snapshots into provenance-tagged reusable data products."
 readme = "README.md"
 license = { file = "LICENSE" }
